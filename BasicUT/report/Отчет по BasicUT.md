@@ -1,13 +1,11 @@
 
-Выполнил студент: Рыбка Иосиф Эдуардович
+Выполнила: Скобелева Кристина
 
-Группа: ИВТ2
+Группа: 1 ИВТ2
 
 ## Тестирование
 
 ### Вывод тестового раннера
-
-<img width="456" height="296" alt="tests" src="https://github.com/user-attachments/assets/1dd64574-1cdf-4f1c-90ad-d6dcef636bd2" />
 
 ```text
 Running 13 tests...
