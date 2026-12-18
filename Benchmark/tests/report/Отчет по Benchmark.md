@@ -8,4 +8,3 @@
 
 ![Скриншот тестов](images/test.png)
 
-![Скриншот тестов](images/otchet.png)
